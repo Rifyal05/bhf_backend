@@ -1,6 +1,6 @@
 cnn_model/predict.py
-model/feedback/kamus_normalisasi.csv
-model/feedback/model_klasifikasi.onnx
+model/feedback/kamus_normalisasi.csv    =====>>> PASTIKAN ADA.
+model/feedback/model_klasifikasi.onnx   =====>>> PASTIKAN ADA
 models/feedback.py
 routes/auth.py
 routes/body_detection.py
